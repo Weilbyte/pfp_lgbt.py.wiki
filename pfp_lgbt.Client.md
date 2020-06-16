@@ -11,11 +11,18 @@ Object for the API Wrapper client.
 * `user-agent` *str, optional* - User-Agent to send the requests with. Defaults to 'pfp_lgbt.py/0.1.0'.
 * `key` *string, optional* - API Key, not yet used - serving just as a placeholder. Defaults to None.
 
+### close 
+```py 
+ | close()
+```
+
+Closes the aiohttp Client Session. 
+
 ### flags
 ```py
  | flags()
 ```
-Retrieve all available flags.
+Retrieve all available flags. Asynchronous.
 
 **Returns:**
 * `list` - List of all available flags, as `pfp_lgbt.Flag` classes 
@@ -38,7 +45,7 @@ Retrieves icon for a specific Flag.
  | iconBytes(flag)
 ```
 
-Retrieves the icon for a specific Flag in bytes.
+Retrieves the icon for a specific Flag in bytes. Asynchronous.
 
 **Arguments:**
 * `flag` *pfp_lgbt.Flag* - The Flag to retrieve the icon for.
@@ -51,7 +58,7 @@ Retrieves the icon for a specific Flag in bytes.
  | imageStatic(image, itype, istyle, flag, iformat='png', output_file=None)
 ```
 
-Generates a static pride image from the API.
+Generates a static pride image from the API. Asynchronous.
 
 **Arguments:**
 * `image` *string* - The bytes, URL link or path of the input image.
@@ -74,7 +81,7 @@ Generates a static pride image from the API.
  | imageAnimated(image, itype, flag, output_file=None)
 ```
 
-Generates an animated pride image from the API.
+Generates an animated pride image from the API. Asynchronous.
 
 **Arguments:**
 * `image` *string* - The bytes, URL link or path of the input image.
