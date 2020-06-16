@@ -57,7 +57,7 @@ Generates a static pride image from the API.
 * `image` *string* - The bytes, URL link or path of the input image.
 * `itype` *string* - The output image type. Can be 'circle', 'overlay', 'square' or 'background'.
 * `istyle` *string* - The output image style. Can be either 'solid' or 'gradient'.
-* `flag` *Flag* - The Flag to create the image with.
+* `flag` *pfp_lgbt.Flag* - The Flag to create the image with.
 * `iformat` *str, optional* - The output image format. Can be either 'png' or 'jpg'. Defaults to 'png'.
 * `output_file` *string, optional* - If not None, the output image will also be created under this path. Defaults to None.
 
@@ -79,7 +79,7 @@ Generates an animated pride image from the API.
 **Arguments:**
 * `image` *string* - The bytes, URL link or path of the input image.
 * `itype` *string* - The output image type. Can be either 'circle' or 'square'.
-* `flag` *Flag* - The Flag to create the image with.
+* `flag` *pfp_lgbt.Flag* - The Flag to create the image with.
 * `output_file` *string, optional* - If not None, the output image will also be created under this path. Defaults to None.
 
 **Raises:**
