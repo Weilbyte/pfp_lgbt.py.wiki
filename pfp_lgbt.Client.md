@@ -16,7 +16,7 @@ Object for the API Wrapper client.
  | close()
 ```
 
-Closes the aiohttp Client Session. 
+Closes the aiohttp Client Session. Asynchronous. 
 
 ### flags
 ```py
